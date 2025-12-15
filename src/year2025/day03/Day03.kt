@@ -10,12 +10,9 @@ fun main() {
     // Convert to List<List<Int>>
     val convertedInput = input.asSequence().map { it -> it.toList().map { it.digitToInt() } }.toList()
 
-    val joltsPart1 = calculateJolts(convertedInput, 2)
-    val joltsPart2 = calculateJolts(convertedInput, 12)
-
     println("Day 3:")
-    println("Part 1, Result: $joltsPart1")
-    println("Part 2, Result: $joltsPart2")
+    println("Part 1, Total output joltages: ${calculateJolts(convertedInput, 2)}")
+    println("Part 2, Total output joltages: ${calculateJolts(convertedInput, 12)}")
 }
 
 // Takes in list of the battery banks and calculates max jolts based on number of banks needed.

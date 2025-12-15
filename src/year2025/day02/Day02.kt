@@ -9,12 +9,9 @@ fun main() {
     // To 2D Long array.
     val ranges = input.asSequence().map { it -> it.split("-").map { it.toLong() }}.toList()
 
-    val sumPart1 = part1(ranges)
-    val sumPart2 = part2(ranges)
-
-     println("Day 2:")
-    println("Part 1, Sum of invalid IDs: $sumPart1" )
-    println("Part 2, Sum of invalid IDs: $sumPart2" )
+    println("Day 2:")
+    println("Part 1, Sum of invalid IDs: ${part1(ranges)}" )
+    println("Part 2, Sum of invalid IDs: ${part2(ranges)}" )
 }
 
 // Divides the number in two and checks if two parts is equal. Sums together if true.

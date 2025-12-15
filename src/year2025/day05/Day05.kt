@@ -35,7 +35,7 @@ private fun part1(idRanges: List<Range>, ingredientIds: List<Long>): Long {
 private fun part2(unmergedIdRanges: List<Range>): Long {
     var idRanges = unmergedIdRanges.toMutableList()
 
-    // Would be faster if using a method that didn't use double loops
+    // TODO: Would be faster if using a method that didn't use so many loops
     var changed = true
     while (changed) {
         changed = false
